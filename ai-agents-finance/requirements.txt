@@ -1,0 +1,15 @@
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Financial data
+yfinance>=0.2.0
+
+# LLM integration (choose one — see notebook for details)
+openai>=1.0.0          # OpenAI GPT-4 / GPT-3.5
+# anthropic>=0.25.0   # Anthropic Claude (alternative)
+# groq>=0.4.0         # Groq — free tier available
+
+# Word report output
+python-docx>=1.0.0
